@@ -1,0 +1,1 @@
+https://www.figma.com/file/n2XDtHZ759fWQNeExyjkfq/CodersCamp2020.Project.TypeScript.Chess-(Copy)?node-id=4903%3A2076
