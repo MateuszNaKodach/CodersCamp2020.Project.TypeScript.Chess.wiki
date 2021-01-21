@@ -1,5 +1,6 @@
-https://docs.google.com/document/d/1naOuhQkPJfJT0M7QBb_VkimPeLkU3XtZD4JoGYuPs40/edit?usp=sharing
+https://docs.google.com/document/d/1naOuhQkPJfJT0M7QBb_VkimPeLkU3XtZD4JoGYuPs40/edit?usp=sharing - _**wersja sformatowana**_
 
+_**Wersja skopiowana z doc'a:**_
 Krok po kroku co zostało zrobione
 
 Package.json (częściowo) oraz inne pliki typu: gitignore, prettierrc (dodana jedna linijka: "printWidth": 140 - określa długość linii, po której nastąpi jej złamanie), .babelrc skopiowane z projektu JS. 
